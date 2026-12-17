@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="https://maxdn.bootstrapcdn.com/">
+    <title>Document</title>
+    <style>
+        *{ 
+            box-sizing: border-box;
+        }
+        .left{
+            background-color:lightpink;
+            color:blue;
+           float: left;
+           text-align: center;
+           width:200px;
+           height:150px;
+           padding:30px;
+        }
+        .main{
+            background-color:aquamarine ;
+            color: brown;
+           float: left;
+           width:200px;
+           height:150px;
+           text-align: center;
+           padding:30px;
+        }
+        .right{
+            background-color: aqua;
+            color: black;
+           float: left;
+      text-align: center;
+           width:200px;
+           height:150px;
+           padding:30px;
+        }
+        @media screen and (min-width:800px)
+        {.left,.main,.right
+        {
+      width:100% ;
+      font-size:3vw;
+        }}
+    </style>
+</head>
+<body>
+    <h2 style="text-align: center; color: blue;">Media Queries</h2>
+
+    <p style="text-align: left;color: blue;">Resize the browser window to see changes above 800px!</p>
+    <div class="col-sm-5 left">
+    <p> Left Menu </p>
+</div>
+<div class="main">
+    <p> Main Menu </p>
+</div>
+<div class="right">
+    <p> Right Menu </p>
+</div>
+</body>
+</html>
