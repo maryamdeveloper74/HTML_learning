@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Txtinput</title>
+    <style> .color{
+color:darkblue;
+font-family:'Times New Roman', Times, serif;
+font-size:20px;
+    }
+    h2{
+        
+        color:darkblue;
+        font-family:Georgia, 'Times New Roman', Times, serif;
+        font-size: 3vw;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+    </style>
+</head>
+<body style="background-color: lightgreen;">
+    <h2 > Input Type Text</h2>
+   <br> <br>
+    <form  class="color"  action="https://www.w3schools.com/" target="_self" method="post">
+    <fieldset>
+        <legend class="color">Private Information</legend>
+        First Name:<br>
+    <input  type="text" name="firstname" maxlength="200"> <br>
+    Last Name:<br>
+    <input type="text" name="lastname" maxlength="200"><br>
+    Age:<br>
+    <input type="number" name="age"><br>
+    Password:<br>
+    <input type="password" name="password"><br>
+    Email:<br>
+    <input type="email" name="email"><br>
+   Alternative Email:<br>
+   <input type="url" name="alternative email"><br>
+    Mobile Number:<br>
+    <input type=”tel” name=”phon” pattern=[0]{1}-[9]{1}-[0-3]{1}-[0-9]{8}><br>
+    <br>
+    City of Birth:<br>
+    <select >
+        <option class="color">Tehran</option>
+        <optin class="color">Ardebil</optin>
+        <option class="color">tabriz</option>
+        <option class="color">Shiraz</option>
+    </select> <br>
+    Birthday Day:<br>
+    <input type="date" name="bday" min="1300" max="1450"><br>
+    Birthday Month:<br>
+    <input type="month" name="bday month"><br>
+    Birthday Year:<br>
+    <input type="month" name="bday year"><br>
+    Birthdar Time:<br>
+    <input type="datetim>e-local" name="bdaytime"><br>
+    Description:<br>
+    <textarea name="description" row="200" cols="30"></textarea>
+<br>
+     <input type="submit" name="submit">
+    <br>
+    <input type="reset" name="reset" style="width: 57px;">
+   </fieldset>
+  
+</form>
+<br><br><br>
+<br><br><br>
+<hr>
+<br>
+<h2>Input Type Radio</h2>
+<br> 
+<form  class="color"  action="https://www.w3schools.com/" target="_self" method="post">
+<br>
+   <fieldset >
+    <legend class="color"> Gender Information</legend>
+    <br>
+<input type="radio" name="gender" value="male">
+  Man <br>
+<input type="radio" name="gender" value="women" checked>
+Women<br>
+<input type="radio" name="gender" value="none"> 
+none<br><br>
+<input type="submit" name="submit">
+
+</fieldset>
+<br> <br>
+<fieldset>
+ <legend class="color">Car Informatio</legend>
+ <br>
+ <input type="radio" name="car">volvo
+ <br>
+ <input type="radio" name="car">benz
+ <br>
+ <input type="radio" name="car" checked>porche
+ <br>
+ <input type="radio" name="car">bmw
+ <br>
+ <br>
+ <input type="submit" name="submit">
+</fieldset>
+<br>
+ <fieldset>
+    <legend class="color">Ownership Informatin</legend>
+    <br>
+    <p class="color">Which one do you own?</p>
+    <input type="checkbox" name="bike">Bicycle
+    <br>
+    <input type="checkbox" name="automobile">automobile
+    <br>
+    <input type="checkbox" name="motorcycle">motorcycle
+    <br>
+    <input type="submit" name="submit">
+   </fieldset>
+</form>
+</body>
+</html>
