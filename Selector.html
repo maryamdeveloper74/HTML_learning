@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attribute Selector</title>
+    <style>
+        * {
+            background-color: paleturquoise;
+            padding:5px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+       input[type="text"]  {
+         color:rgb(198, 16, 235);
+         font-size: 20px;
+        }
+        input[type="radio"] {
+            color:brown;
+            font-size: 20px;
+            accent-color:brown;
+        }
+        input[maxlength] {
+            color:crimson;
+            font-size: 20px;
+        }
+        lable {
+            color:blue;
+            font-size:20px;
+        }
+        a[href^="https"]  {
+            color:green;
+            font-size:3opx;
+        }
+        a[href*=".com"] {
+            color:red;
+            
+        }
+        img[src*=".com"] {
+            width:150px;
+            height:150px;
+        }
+        .h {
+            color:blueviolet;
+            padding :10px;
+        }
+    </style>
+</head>
+<body>
+    <form action="https://www.reactapp.ir/" target="_self" method="post">
+       <h2>Personal Information</h2> <br>
+  <fieldset>
+         <legend>For Employment</legend>
+         <p>*- Information form -*</p> <br>
+         <lable>First Name:</lable><br>
+         <input type="text" placeholder="Enter your Name" > <br> <br>
+         <lable>Last Name: </lable>><br>
+         <input type="text" placeholder="Enter your lastname" > <br> <br>
+         <lable> E-mail:</lable> <br>
+         <input type="email" name="mail" maxlength="50"> <br> <br>
+ <section>
+    <p> Gender:</p>
+    <lable>
+        <input type="radio" name="gender"> Man <br>
+        <input type="radio" name="gender"> Woman <br>
+        <input type="radio" name="gender"> Non-Declaration <br>
+    </lable>
+  </section>
+  <p>
+    <a href="https://reactapp.ir/" target="_blank" title="Login to the ReactApp Site"> <em>Click to enter the site </em></a>
+  </p>
+  <p>
+    <a href="https://solinbazar.com/solinote/flower-markets-in-tehran/" target="_self" method="post"> Tehran Flower Garden:
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn3HYYvBxzuverqOP_gFGxLjEt-OnNk2RQTEdTCd-SEQ&s=10" target="_blank" alt="Image of a waterfall with a lush green space">
+  </a>
+</p>
+  </fieldset>
+</body>
+</html>
