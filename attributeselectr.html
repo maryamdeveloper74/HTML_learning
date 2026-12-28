@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        label {
+            color:brown;
+            font-size: 20px;
+        }
+        input::placeholder {
+            color:red;
+        }
+       [maxlength] {
+            font-size: 20px;
+        }
+        [type="radio"] {
+            accent-color: yellow;
+            font-size:30px;
+        }
+        [type="date"] {
+            font-size: 20px;
+        }
+        [type="submit"] {
+            color:red;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+  <form action="https://reactapp.ir"  method="post">
+    <label>Name:</label> <br>
+    <input type="text" maxlength="50" placeholder="Enter your Name"> <br><br>
+    <label> Last Name:</label><br>
+    <input type="text" maxlength="50" placeholder="Enter your Lastname"><br><br>
+    <label>Age:</label><br>
+    <input type="date" ><br><br>
+    <label>Gender:</label><br>
+    <input type="radio" >Man <br>
+    <input type="radio">Woman <br>
+    <input type="radio"> Reluctance to declare <br>
+    <br><br>
+    <input type="submit" value="Send Information"><br>
+
+  </form>
+</body>
+</html>

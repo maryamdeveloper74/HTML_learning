@@ -6,31 +6,38 @@
     <title>pseudo-class</title>
 </head>
   <style>
+    * {
+      background-color: peachpuff;
+    }
 a:link {
 color:green;
-background-color: transparent;
-text-decoration: none;
+background-color: transparent;/*رنگ پس زمینه شفاف می شودو رنگ پس زمینه عنصر دیده می شود.*/
+text-decoration-line: underline;
+text-decoration-style: double;
 }
 a:visited {
-color: pink;
-background-color: transparent;
-text-decoration: none;
+color: blueviolet;
+background-color: transparent;/*رنگ پس زمینه شفاف می شود.*/
+text-decoration-line: line-through;
+text-decoration-style: double;
+text-decoration-thickness:10px;
 }
 a:hover {
-color: red;
-background-color: transparent;
-text-decoration: underline;
+color: rgb(250, 97, 97);
+background-color: transparent;/*رنگ پس زمینه شفاف می شود.*/
+text-decoration-style:wavy ;
 }
 a:active {
-color:yellow;
-background-color: transparent;
-text-decoration: underline;
+color:red;
+background-color: transparent;/*رنگ پس زمینه شفاف می شود.*/
+text-decoration-line: overline;
+text-decoration-style:wavy ;
 }
 </style>
 <body>
  <h2>Link Color</h2>
  <p>You can change the default colors of links</p> 
- <a href="html_images.asp" target="_blank">HTML Images</a>
+ <a href="https://wpnovin.com/knowledge-base/what-is-the-website-address/" target="_blank">Novin word press</a>
     
 </body>
 </html>

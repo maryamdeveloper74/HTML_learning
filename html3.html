@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+             box-sizing: border-box;
+             font-size: 20px;
+        }
+        body {
+            background-color: peachpuff;
+        }
+        .table { 
+            background-color: aquamarine;
+        }
+        table ,th , td {
+          margin: auto;
+          border:1px solid green;
+          border-collapse: collapse;
+          padding:5px;
+          text-align: center;
+        }
+        #title {
+            color:blue;
+        }
+        div a {
+            color:brown;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            display: block;
+            text-align: center;
+            font-size: 50px;
+        }
+        div img {
+            width: 300px;
+            height: 250px;
+        }
+        div p+p+p {
+            color:crimson;
+        }
+        div+p+p+p {
+           color:blueviolet;
+        }
+        img~h2 {
+            color:chartreuse;
+            font-size: 30px;
+        }
+        p.table {
+            color:deeppink;
+            font-size: 30px;
+        }
+    </style>
+</head>
+<body>
+   <a href="https://reactapp.ir/" title="educational site" style="display:block; text-align:center">click here</a>
+   <img src="image link" alt="fdgg" title="" width="2" hight="df">
+   <a href="dfvvgd" title="nbv" target="_blank">
+    <img src="kjhg" alt="kmj" style="color:klfdmjn;" title="lksjm">
+   </a>
+   <img src="jmhg" alt="l9oiuy" style="float:right; overflow: auto; mix-blend-mode: difference;">
+   <h2>for testing img~h2</h2>
+   <p>  <abbr title="world health organization"> WHO </abbr></p>
+   <p> <cite> the scream</cite>writen by edvard munch</p>
+<ul style="list-style-type: circle;">
+    <li>coffee</li>
+    <li>Tea</li>
+</ul>
+<ol type="1" reversed start="4">
+    <li>water</li>
+    <li>milk</li>
+    <li>coola</li>
+</ol>
+<dl>
+    <dt>coffe</dt>
+    <dd>A hot and brown drink</dd>
+</dl>
+<table class="table">
+    <caption >student information</caption>
+     <thead id="title">
+       <tr>
+         <th >name</th>
+         <th>age</th>
+         <th>city of bearth</th>
+       </tr>
+     </thead>
+     <tbody>
+       <tr>
+        <td>ali</td>
+        <td>20</td>
+        <td>tehran</td>
+      </tr>
+      <tr>
+        <td>maryam</td>
+        <td>31</td>
+        <td>ardebil</td>
+      </tr>
+    </tbody>
+    <tfoot >
+     <tr>  
+       <td colspan="3">The average age is about 25</td>  
+    </tr>
+   </tfoot>
+ </table>
+  <br>
+ <div>
+     <p>in div tag with div p+p+p</p>
+    <p>Every day is a new chance to grow.</p>
+     <p>Small steps can lead to big changes.</p>
+      <span><p>This paragraph is in the span</p></span>
+       <p>Believe in yourself and keep trying.</p>
+  <br>
+       <a href="https://reactapp.ir/" target="_blank"> reactapp site
+        <img src="https://reactapp.ir/wp-content/uploads/jspic-1-768x289.jpg" alt="javascript site">
+    </a>
+    <h2>for testing img~h2:because it's outside the image the rules are not applied.  </h2>
+    <br>
+     <p>**inside the div tag but away from it with div+p+p+p**</p>
+    <p>Every day is a new chance to grow.</p>
+    <p>Small steps can lead to big changes.</p>
+</div>
+  <p>outside of div</p>
+    <p>Every day is a new chance to grow.</p>
+     <p>Small steps can lead to big changes.</p>
+     <span> <p>This paragraph is in the span</p></span>
+       <p>Believe in yourself and keep trying.</p>
+       <p class="table">for selector connection test</p>
+</body>
+</html>
