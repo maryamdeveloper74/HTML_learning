@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pseudo-class</title>
+</head>
+  <style>
+    * {
+      background-color: peachpuff;
+    }
+a:link {
+color:green;
+background-color: transparent;/*رنگ پس زمینه شفاف می شودو رنگ پس زمینه عنصر دیده می شود.*/
+text-decoration-color: aqua;
+text-decoration-line: underline;
+text-decoration-style: double;
+}
+a:visited {
+color: blueviolet;
+background-color: transparent;/*رنگ پس زمینه شفاف می شود.*/
+text-decoration-color: rgb(43, 220, 226);
+text-decoration-line: line-through;
+text-decoration-style: double;
+text-decoration-thickness:10px;
+}
+a:hover {
+color: rgb(250, 97, 97);
+background-color: transparent;/*رنگ پس زمینه شفاف می شود.*/
+text-decoration-color: chartreuse;
+text-decoration-style:wavy ;
+}
+a:active {
+color:red;
+background-color: transparent;/*رنگ پس زمینه شفاف می شود.*/
+text-decoration-color: coral;
+text-decoration-line: overline;
+text-decoration-style:wavy ;
+}
+a:focus {
+  color:darkturquoise;
+  background-color: transparent;
+  text-decoration-line: underline;
+  text-decoration-color: chocolate;
+  text-decoration-style: wavy;
+  text-decoration-thickness: 2px;
+}
+</style>
+<body>
+ <h2>Link Color</h2>
+ <p>You can change the default colors of links</p> 
+ <a href="https://wpnovin.com/knowledge-base/what-is-the-website-address/" target="_blank">Novin word press</a>
+ <br>
+ <a href="https://arcfava.com/%D8%AA%D9%81%D8%A7%D9%88%D8%AA-%D8%A2%D8%AF%D8%B1%D8%B3-%D8%A7%DB%8C%D9%85%DB%8C%D9%84-%D9%88-%D8%A2%D8%AF%D8%B1%D8%B3-%D9%88%D8%A8-%D8%B3%D8%A7%DB%8C%D8%AA/" target="_blank">ark fava site</a>
+</body>
+</html>

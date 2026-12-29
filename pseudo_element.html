@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pseudo elemenr</title>
+    <style>
+        * {
+            background-color: peachpuff;
+            font-size: 30px;
+        }
+h1::before , h1::after { 
+    content: "⁙ ";
+    color:red;
+    margin: 5px;
+}
+h2::first-letter {
+    color:rgb(32, 129, 32);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-style: italic;
+}
+p:first-of-type::first-line {
+    color: brown;
+    text-decoration-line: underline;
+    text-decoration-style: solid;
+    text-decoration-color: chocolate;
+    text-decoration-thickness: 2px;
+}
+p:nth-of-type(2) {
+    color:red;
+}
+p::before ,p::after {
+    content:"❤";
+    color:red;
+    font-size:30px;
+}
+label {
+    color:blueviolet;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-decoration-line: underline;
+    text-decoration-color: violet;
+}
+:root {
+    --color:rgb(250, 119, 4);
+}
+input {
+    width:200px;
+}
+input::placeholder {
+    color:var(--color);
+    font-size:20px;
+}
+p::selection {
+    color:var(--color);
+    font-size:50px;
+    background-color: antiquewhite;
+}
+    </style>
+</head>
+<body>
+    <h1>Heading</h1>
+    <h2>Heading 2</h2>
+    <p>first paragraph</p>
+    <p>second paragraph</p>
+    <label>Name:</label><br>
+    <input type="text" placeholder="Enter your name" maxlength="30" w>
+</body>
+</html>
