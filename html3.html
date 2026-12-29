@@ -36,6 +36,10 @@
             width: 300px;
             height: 250px;
         }
+        section>p {
+            color:brown;
+            font-size:30px;
+        }
         div p+p+p {
             color:crimson;
         }
@@ -49,6 +53,11 @@
         p.table {
             color:deeppink;
             font-size: 30px;
+        }
+        a:lang(en) {
+            color:red;
+            text-decoration-color: coral;
+            text-decoration-style:wavy ;
         }
     </style>
 </head>
@@ -115,7 +124,7 @@
     </a>
     <h2>for testing img~h2:because it's outside the image the rules are not applied.  </h2>
     <br>
-     <p>**inside the div tag but away from it with div+p+p+p**</p>
+     <p>**inside the div tag but away from it with div p+p+p**</p>
     <p>Every day is a new chance to grow.</p>
     <p>Small steps can lead to big changes.</p>
 </div>
@@ -125,5 +134,14 @@
      <span> <p>This paragraph is in the span</p></span>
        <p>Believe in yourself and keep trying.</p>
        <p class="table">for selector connection test</p>
-</body>
+    <section>
+        <p>Keep moving forward.</p>
+       <span><p> in span :Life is full of surprises.</p></span>
+          <p>Never stop dreaming.</p>
+           <span><p>in span:Enjoy every moment.</p></span>
+            <p>Be kind to others.</p>
+             <p>Practice makes progress.</p>
+        
+    </section>
+    </body>
 </html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+input:required {
+    border: 2px solid blue;
+}
+
+input:optional {
+    border: 2px solid gray;
+}
+
+input:valid {
+    background-color: lightgreen;
+}
+
+input:invalid {
+    background-color: pink;
+}
+
+input:in-range {
+    border: 2px solid green;
+}
+
+input:out-of-range {
+    border: 2px solid red;
+}
+</style>
+</head>
+
+<body>
+
+<form>
+    <p>Email:</p>
+    <input type="email" required>
+
+    <p>Name:</p>
+    <input type="text">
+
+    <p>Age:</p>
+    <input type="number" min="10" max="50">
+
+    <br><br>
+    <button type="submit">Submit</button>
+</form>
+
+</body>
+</html>
