@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            background-color: rgb(255, 196, 205);
+            box-sizing: border-box;
+            font-size: 30px;
+        }
+         div >p:first-of-type {
+            color:blueviolet;
+            font-family:Verdana, Geneva, Tahoma, sans-serif ;
+        }
+         div > p:last-of-type {
+            color:rgb(2, 248, 43);
+         }
+         div >p:nth-of-type(3) {
+            color:orange;
+         }
+         div >p:nth-last-of-type(3) {
+            color:orangered;
+         }
+         div >h2:first-of-type {
+            color:blue;
+         }
+         div >h2:last-of-type {
+            color:rgb(78, 78, 236);
+         }
+         div >h2:nth-of-type(2) {
+            color:rgb(74, 74, 146);
+         }
+        div >h2:nth-last-of-type(2) {
+            color:rgb(38, 38, 82);
+         }
+         div >:not(div) {
+            color:rgb(214, 15, 15);
+         }
+    </style>
+</head>
+<body>
+    <div>
+        <p>paragraph1</p>
+        <h2>heading1</h2>
+        <p>paragraph2</p>
+        <h2>heading2</h2>
+        <p>paragraph3</p>
+        <h2>heading3</h2>
+        <p>paragraph4</p>
+        <h2>heading3</h2>
+        <a href="https://reactapp.ir/" target="_blank">click here</a>
+    </div>
+</body>
+</html>

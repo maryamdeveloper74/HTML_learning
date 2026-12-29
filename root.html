@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            background-color: peachpuff;
+        }
+        :root {
+           --color:rgb(82, 162, 236);
+          --coloor:rgb(221, 111, 38);
+           --main-color:rgb(199, 9, 167);
+           --rang:rgb(245, 68, 68);
+        }
+        p {
+            font-size: 20px;
+        }
+        div >:first-child {
+            font-size: 30px;
+            color:var(--rang);
+        }
+        div >:nth-child(2) {
+            color:var(--color);
+            font-size:25px;
+        }
+        div >:nth-last-child(3) {
+            color:var(--main-color);
+            font-size: 30px;
+        }
+        div >:last-child {
+            color:var(--coloor);
+        }
+        div >:only-child {
+            color:rgb(3, 253, 86);
+            background-color: rgb(194, 235, 235);
+            font-size:30px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h2>only child</h2>
+    </div>
+    <div>
+        <p>paragraph1</p>
+        <h2>heading1</h2>
+        <p>paragraph2</p>
+        <h2>heading2</h2>
+        <p>paragraph3</p>
+        <h2>heading3</h2>
+    </div>
+</body>
+</html>
